@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dog API Explorer </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1> Dog API Explorer</h1>
+    <p class="subtitle">Todas las razas, sub-razas e imágenes</p>
+    <div class="controls">
+        <div class="categories-container">
+            <button onclick="cargarTodasLasRazas()"> Todas las razas</button>
+            <button onclick="mostrarImagenAleatoriaGlobal()"> Perro aleatorio</button>
+        </div>
+        <div class="sort-container">
+            <label for="sortOrder">Ordenar:</label>
+            <select id="sortOrder" onchange="ordenarRazas()">
+                <option value="az">A - Z</option>
+                <option value="za">Z - A</option>
+            </select>
+        </div>
+    </div>
+    <div class="search-container">
+        <input type="text" id="dogInput" placeholder="Ej: hound, terrier, corgi..." autocomplete="off">
+        <button onclick="buscarRaza()"> Buscar raza</button>
+    </div>
+    <div class="main-content">
+        <section id="results" class="grid-perros"></section>
+        <section id="details" class="detalle-perro"></section>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
